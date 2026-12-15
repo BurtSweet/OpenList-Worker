@@ -155,4 +155,10 @@
       "enabled": true
     }
   },
+"d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "4818c401-2916-4a17-9302-ce16c835afd6"
+    }
+  ],
 }
